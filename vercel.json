@@ -4,8 +4,8 @@
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/index.py": {
-      "runtime": "python3.12",
-      "maxDuration": 30
+      "maxDuration": 30,
+      "excludeFiles": "{frontend/**,backend/tests/**,backend/.venv/**,docs/**,*.pdf}"
     }
   },
   "rewrites": [
@@ -18,7 +18,7 @@
       "destination": "/api/index.py"
     },
     {
-      "source": "/((?!api/|uploads/|assets/).*)",
+      "source": "/((?!api/|uploads/|assets/|images/|brand/).*)",
       "destination": "/index.html"
     }
   ]

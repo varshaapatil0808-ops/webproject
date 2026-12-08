@@ -24,6 +24,8 @@ def _resolve_secret_key(base_dir: Path) -> str:
 def normalize_database_url(raw_url: str | None, base_dir: Path) -> str:
     url = (raw_url or "").strip()
     if not url:
+        if os.environ.get("VERCEL"):
+            return "sqlite:////tmp/marketmate_vercel.db"
         return f"sqlite:///{(base_dir / 'marketmate_local.db').as_posix()}"
     if url.startswith("postgres://"):
         url = "postgresql+psycopg://" + url[len("postgres://"):]
