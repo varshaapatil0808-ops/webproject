@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 56" width="248" height="56" role="img" aria-label="MarketMate AI">
+  <title>MarketMate AI</title>
+  <g transform="translate(2, 2)">
+    <path d="M13 2.5h30a10.5 10.5 0 0 1 10.5 10.5v22A10.5 10.5 0 0 1 43 45.5H19L8.5 53V45.5A10.5 10.5 0 0 1 2.5 35V13A10.5 10.5 0 0 1 13 2.5z" fill="none" stroke="#FAF8F5" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="13" y="26" width="7" height="12" rx="3" fill="#FAF8F5"/>
+    <rect x="24.5" y="19" width="7" height="19" rx="3" fill="#FAF8F5"/>
+    <rect x="36" y="12" width="7" height="26" rx="3" fill="#14B8A6"/>
+  </g>
+  <text x="72" y="37" font-family="Inter, Manrope, Geist, system-ui, -apple-system, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.02em" fill="#FAF8F5">MarketMate <tspan font-size="18" font-weight="300" fill="#94A3B8">AI</tspan></text>
+</svg>

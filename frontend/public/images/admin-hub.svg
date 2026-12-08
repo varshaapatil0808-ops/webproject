@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Platform Admin and Analytics Control">
+  <defs>
+    <linearGradient id="bgAdmin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="20" fill="url(#bgAdmin)" opacity="0.16"/>
+  <rect x="46" y="44" width="228" height="152" rx="16" fill="#FFFFFF" stroke="#14B8A6" stroke-width="3"/>
+  <rect x="64" y="64" width="72" height="14" rx="7" fill="#14B8A6"/>
+  <!-- Bars -->
+  <rect x="68" y="136" width="24" height="40" rx="6" fill="#14B8A6"/>
+  <rect x="104" y="114" width="24" height="62" rx="6" fill="#10B981"/>
+  <rect x="140" y="96" width="24" height="80" rx="6" fill="#F59E0B"/>
+  <rect x="176" y="108" width="24" height="68" rx="6" fill="#F43F5E"/>
+  <rect x="212" y="84" width="24" height="92" rx="6" fill="#6366F1"/>
+</svg>

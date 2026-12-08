@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Cold Brew Coffee Bottle">
+  <defs>
+    <linearGradient id="bgCold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="coffeeLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#451A03"/>
+      <stop offset="100%" stop-color="#1C0F07"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="20" fill="url(#bgCold)" opacity="0.16"/>
+  <ellipse cx="160" cy="196" rx="76" ry="14" fill="#111827" opacity="0.14"/>
+  <!-- Glass Bottle -->
+  <rect x="144" y="34" width="32" height="16" rx="4" fill="#14B8A6"/>
+  <path d="M146 50 L174 50 L188 86 L188 184 C188 192, 132 192, 132 184 L132 86 Z" fill="#E0F2FE" stroke="#0D9488" stroke-width="3"/>
+  <path d="M135 96 L185 96 L185 182 C185 188, 135 188, 135 182 Z" fill="url(#coffeeLiquid)"/>
+  <!-- Label -->
+  <rect x="139" y="116" width="42" height="44" rx="6" fill="#FFFFFF" opacity="0.94"/>
+  <circle cx="160" cy="132" r="9" fill="#10B981"/>
+  <rect x="146" y="146" width="28" height="5" rx="2.5" fill="#111827" opacity="0.7"/>
+  <!-- Ice cubes beside bottle -->
+  <rect x="200" y="156" width="26" height="26" rx="6" transform="rotate(14 213 169)" fill="#BAE6FD" opacity="0.85"/>
+  <rect x="92" y="160" width="22" height="22" rx="5" transform="rotate(-12 103 171)" fill="#BAE6FD" opacity="0.85"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "MarketMate AI",
+  "short_name": "MarketMate",
+  "description": "Your marketing, made simple. Smart marketing assistant for small businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#0D9488",
+  "icons": [
+    {
+      "src": "/brand/logo-icon-light.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
